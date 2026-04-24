@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>fluid sim</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- tab buttons -->
+  <header class="toolbar">
+    <button id="btn-sph" class="active">SPH</button>
+    <button id="btn-grid">Stable Fluids</button>
+  </header>
+
+
+  <!-- canvas -->
+  <canvas id="gfx" tabindex="0"></canvas>
+
+  <!-- scripts -->
+  <noscript>your browser needs javascript enabled to run the simulation</noscript>
+  <script type="module" src="./src/main.js"></script>
+  <script src='https://cdn.jsdelivr.net/npm/eruda'></script>
+  <script>eruda.init();</script>
+</body>
+</html>
